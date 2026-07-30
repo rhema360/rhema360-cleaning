@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Limpieza comercial y residencial premium en Orlando, Avalon Park y alrededores. Alfombras, ventanas, pisos tile y VCT. Cotización gratis por WhatsApp.">
+<link rel="canonical" href="https://www.rhema360cleaning.com/" />
+
+<meta property="og:title" content="Rhema 360 Cleaning Services · Limpieza comercial y residencial" />
+<meta property="og:description" content="Alfombras, ventanas, pisos tile y VCT. Servicio comercial y residencial premium en Orlando y Avalon Park." />
+<meta property="og:url" content="https://www.rhema360cleaning.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_US" />
+<meta property="og:image" content="https://www.rhema360cleaning.com/logo.png" />
+
+<!-- Meta Pixel: PENDIENTE — crear un Pixel nuevo en Meta Business Suite para esta marca
+     (no reusar el ID de Rhema Insurance) y pegar el snippet aquí antes de lanzar anuncios. -->
+
+<title>Rhema 360 Cleaning Services · Limpieza comercial y residencial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #0A1620;
+  --navy-mid: #10202E;
+  --blue: #1D4F91;
+  --green: #3FA34D;
+  --green-light: #6DC66F;
+  --orange: #E36A2E;
+  --orange-light: #F08C4E;
+  --white: #FFFFFF;
+  --muted: #8AA3AE;
+  --border: rgba(230,138,78,0.15);
+  --border-hover: rgba(230,138,78,0.4);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; background: var(--navy); color: var(--white); overflow-x: hidden; }
+h1, h2, h3, .brand { font-family: 'Syne', sans-serif; }
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+.container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+/* NAV */
+nav {
+  position: sticky; top: 0; z-index: 90;
+  background: rgba(10,22,32,0.92);
+  backdrop-filter: blur(20px) saturate(1.5);
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-mark { width: 36px; height: 36px; border-radius: 9px; background: linear-gradient(135deg, var(--blue), var(--green)); display: flex; align-items: center; justify-content: center; font-weight: 800; color: var(--navy); font-size: 15px; }
+.logo-text { font-weight: 700; font-size: 17px; letter-spacing: 0.3px; }
+.nav-links { display: none; align-items: center; gap: 28px; list-style: none; }
+.nav-links a { color: var(--muted); font-size: 14px; font-weight: 500; text-decoration: none; }
+.nav-links a:hover { color: var(--white); }
+.nav-cta { background: linear-gradient(135deg, var(--orange), var(--orange-light)); color: var(--navy) !important; padding: 11px 22px; border-radius: 8px; font-weight: 700 !important; font-size: 14px !important; white-space: nowrap; }
+@media (min-width: 900px) { .nav-links { display: flex; } }
+
+/* HERO */
+.hero { padding: 72px 0 56px; text-align: center; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--green-light); font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; border: 1px solid var(--border); padding: 7px 16px; border-radius: 999px; margin-bottom: 22px; }
+.hero h1 { font-size: clamp(32px, 5vw, 54px); font-weight: 800; line-height: 1.12; margin-bottom: 20px; }
+.hero h1 span { color: var(--orange-light); }
+.hero p.lead { font-size: 18px; color: var(--muted); max-width: 620px; margin: 0 auto 34px; line-height: 1.6; }
+.hero-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 15px 28px; border-radius: 10px; font-weight: 700; font-size: 15px; text-decoration: none; border: none; cursor: pointer; }
+.btn-primary { background: linear-gradient(135deg, var(--orange), var(--orange-light)); color: var(--navy); }
+.btn-primary:hover { filter: brightness(1.08); }
+.btn-ghost { background: transparent; color: var(--white); border: 1px solid var(--border-hover); }
+.btn-ghost:hover { background: rgba(255,255,255,0.04); }
+
+/* TRUST STRIP */
+.trust { padding: 24px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: var(--navy-mid); }
+.trust .container { display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: center; align-items: center; }
+.trust-item { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13.5px; font-weight: 500; }
+.trust-item b { color: var(--white); }
+
+/* SECTIONS */
+section { padding: 72px 0; }
+.section-head { text-align: center; max-width: 640px; margin: 0 auto 48px; }
+.section-head .tag { color: var(--green-light); font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; display: block; }
+.section-head h2 { font-size: clamp(26px, 4vw, 36px); font-weight: 800; margin-bottom: 14px; }
+.section-head p { color: var(--muted); font-size: 16px; line-height: 1.6; }
+
+/* SERVICE LINES (comercial / residencial) */
+.lines { display: grid; grid-template-columns: 1fr; gap: 24px; }
+@media (min-width: 800px) { .lines { grid-template-columns: 1fr 1fr; } }
+.line-card { background: var(--navy-mid); border: 1px solid var(--border); border-radius: 18px; padding: 36px; }
+.line-card .badge { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--green-light); background: rgba(63,163,77,0.14); padding: 6px 14px; border-radius: 999px; margin-bottom: 18px; }
+.line-card h3 { font-size: 22px; font-weight: 700; margin-bottom: 12px; }
+.line-card p { color: var(--muted); line-height: 1.6; margin-bottom: 20px; }
+.line-card ul { list-style: none; margin-bottom: 24px; }
+.line-card li { display: flex; align-items: flex-start; gap: 10px; color: var(--white); font-size: 14.5px; padding: 7px 0; }
+.line-card li::before { content: "✓"; color: var(--green-light); font-weight: 800; flex-shrink: 0; }
+.line-card a.btn { width: 100%; justify-content: center; }
+
+/* WHY US */
+.why-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+@media (min-width: 700px) { .why-grid { grid-template-columns: repeat(3, 1fr); } }
+.why-card { background: var(--navy-mid); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+.why-card .icon { width: 44px; height: 44px; border-radius: 10px; background: rgba(63,163,77,0.14); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; font-size: 20px; }
+.why-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+.why-card p { color: var(--muted); font-size: 14.5px; line-height: 1.6; }
+
+/* QUOTE ESTIMATOR */
+.estimator { background: var(--navy-mid); border: 1px solid var(--border); border-radius: 22px; padding: 40px; max-width: 720px; margin: 0 auto; }
+.estimator .step { display: none; }
+.estimator .step.active { display: block; }
+.estimator h3 { font-size: 20px; margin-bottom: 22px; text-align: center; }
+.opt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 24px; }
+@media (min-width: 560px) { .opt-grid.cols-4 { grid-template-columns: repeat(4, 1fr); } }
+.opt { background: var(--navy); border: 1px solid var(--border); border-radius: 12px; padding: 18px 14px; text-align: center; cursor: pointer; font-size: 14px; font-weight: 600; transition: all 0.15s ease; }
+.opt:hover { border-color: var(--border-hover); }
+.opt.selected { border-color: var(--orange-light); background: rgba(227,106,46,0.14); color: var(--orange-light); }
+.estimator-nav { display: flex; justify-content: space-between; gap: 12px; }
+.result-box { text-align: center; padding: 20px 0; }
+.result-range { font-family: 'Syne', sans-serif; font-size: clamp(30px, 6vw, 44px); font-weight: 800; color: var(--orange-light); margin: 14px 0; }
+.result-note { color: var(--muted); font-size: 13.5px; margin-bottom: 26px; }
+
+/* SERVICE AREA */
+.area-box { background: var(--navy-mid); border: 1px solid var(--border); border-radius: 18px; padding: 36px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between; }
+.area-box h3 { font-size: 19px; margin-bottom: 6px; }
+.area-box p { color: var(--muted); font-size: 14.5px; }
+.zip-pill { background: rgba(63,163,77,0.14); color: var(--green-light); font-weight: 700; padding: 8px 16px; border-radius: 999px; font-size: 13.5px; }
+
+/* FOOTER */
+footer { border-top: 1px solid var(--border); padding: 48px 0 32px; background: var(--navy-mid); }
+.footer-grid { display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; margin-bottom: 32px; }
+.footer-col h4 { font-size: 14px; margin-bottom: 14px; color: var(--white); }
+.footer-col p, .footer-col a { color: var(--muted); font-size: 14px; text-decoration: none; line-height: 2; display: block; }
+.footer-col a:hover { color: var(--green-light); }
+.footer-bottom { text-align: center; color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1px solid var(--border); }
+
+/* WHATSAPP FLOAT */
+.wa-float { position: fixed; bottom: 22px; right: 22px; z-index: 80; background: #25D366; width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(0,0,0,0.35); text-decoration: none; }
+.wa-float svg { width: 28px; height: 28px; fill: white; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="logo">
+    <span class="logo-mark">R</span>
+    <span class="logo-text">Rhema 360 <span style="color:var(--orange-light)">Cleaning</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#comercial">Comercial</a></li>
+    <li><a href="#residencial">Residencial</a></li>
+    <li><a href="#cotizar">Cotizar</a></li>
+    <li><a href="#zona">Zona de servicio</a></li>
+  </ul>
+  <a href="https://wa.me/1XXXXXXXXXX" class="btn nav-cta" target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">Orlando · Avalon Park · Central Florida</span>
+    <h1>Limpieza profesional para tu <span>negocio</span> y tu <span>hogar</span></h1>
+    <p class="lead">Alfombras, ventanas, pisos tile y VCT. Servicio comercial para oficinas y contratos recurrentes, y limpieza residencial premium para casas grandes en Avalon Park y alrededores.</p>
+    <div class="hero-ctas">
+      <a href="https://wa.me/1XXXXXXXXXX" class="btn btn-primary" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+      <a href="#cotizar" class="btn btn-ghost">Calcular estimado</a>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="container">
+    <div class="trust-item"><b>Desde 2022</b>&nbsp;operando en Florida</div>
+    <div class="trust-item">Tecnología y procesos de&nbsp;<b>franquicia certificada</b>&nbsp;(Stratus Building Solutions)</div>
+    <div class="trust-item">Cotización&nbsp;<b>gratis</b>&nbsp;por WhatsApp</div>
+  </div>
+</div>
+
+<section id="servicios">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Nuestros servicios</span>
+      <h2>Dos líneas de servicio, un mismo estándar</h2>
+      <p>Ya seas una oficina, un local comercial o una casa grande que necesita mantenimiento constante.</p>
+    </div>
+    <div class="lines">
+      <div class="line-card" id="comercial">
+        <span class="badge">Comercial</span>
+        <h3>Limpieza comercial y contratos recurrentes</h3>
+        <p>Oficinas, locales, edificios y espacios comerciales — servicio programado o por contrato.</p>
+        <ul>
+          <li>Limpieza de alfombras comerciales</li>
+          <li>Ventanas interiores y exteriores</li>
+          <li>Pisos tile y VCT (encerado y mantenimiento)</li>
+          <li>Contratos recurrentes (semanal, quincenal, mensual)</li>
+        </ul>
+        <a href="https://wa.me/1XXXXXXXXXX?text=Hola%2C%20quiero%20cotizar%20limpieza%20comercial" class="btn btn-primary" target="_blank" rel="noopener">Cotizar limpieza comercial</a>
+      </div>
+      <div class="line-card" id="residencial">
+        <span class="badge">Residencial</span>
+        <h3>Limpieza premium para tu hogar</h3>
+        <p>Casas grandes en Avalon Park y alrededores — servicio profesional con el mismo estándar que usamos en clientes comerciales.</p>
+        <ul>
+          <li>Limpieza profunda de alfombras</li>
+          <li>Ventanas interiores y exteriores</li>
+          <li>Pisos tile y superficies duras</li>
+          <li>Servicio único o recurrente</li>
+        </ul>
+        <a href="https://wa.me/1XXXXXXXXXX?text=Hola%2C%20quiero%20cotizar%20limpieza%20de%20mi%20casa" class="btn btn-primary" target="_blank" rel="noopener">Cotizar limpieza de casa</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Por qué elegirnos</span>
+      <h2>Experiencia real, no solo promesas</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="icon">🧽</div>
+        <h3>Equipo y procesos certificados</h3>
+        <p>Tecnología y estándares de una franquicia nacional de limpieza comercial, aplicados a cada trabajo.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon">📋</div>
+        <h3>Cotización clara, sin sorpresas</h3>
+        <p>Te damos un rango de precio antes de visitar tu espacio, y confirmamos el costo final tras inspección rápida.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon">💬</div>
+        <h3>Atención directa por WhatsApp</h3>
+        <p>Cotiza, agenda y da seguimiento a tu servicio sin llamadas ni formularios largos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cotizar">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Estimado rápido</span>
+      <h2>Calcula un rango estimado en 3 pasos</h2>
+      <p>Esto es un estimado general. El precio final se confirma con una visita o fotos de tu espacio.</p>
+    </div>
+
+    <div class="estimator">
+      <div class="step active" data-step="1">
+        <h3>1. ¿Qué tipo de servicio necesitas?</h3>
+        <div class="opt-grid" id="opt-tipo">
+          <div class="opt" data-value="comercial">Comercial</div>
+          <div class="opt" data-value="residencial">Residencial</div>
+        </div>
+      </div>
+
+      <div class="step" data-step="2">
+        <h3>2. ¿Qué superficie necesita limpieza?</h3>
+        <div class="opt-grid cols-4" id="opt-superficie">
+          <div class="opt" data-value="alfombra">Alfombra</div>
+          <div class="opt" data-value="ventanas">Ventanas</div>
+          <div class="opt" data-value="tile">Pisos tile</div>
+          <div class="opt" data-value="vct">VCT</div>
+        </div>
+      </div>
+
+      <div class="step" data-step="3">
+        <h3>3. ¿Cuál es el tamaño aproximado del espacio?</h3>
+        <div class="opt-grid" id="opt-tamano">
+          <div class="opt" data-value="pequeno">Menos de 1,500 sqft</div>
+          <div class="opt" data-value="mediano">1,500 – 4,000 sqft</div>
+          <div class="opt" data-value="grande">4,000 – 8,000 sqft</div>
+          <div class="opt" data-value="xgrande">Más de 8,000 sqft</div>
+        </div>
+      </div>
+
+      <div class="step" data-step="4">
+        <div class="result-box">
+          <p style="color:var(--muted); font-size:14px;">Tu rango estimado</p>
+          <div class="result-range" id="result-range">$0 – $0</div>
+          <p class="result-note">Estimado no vinculante. El precio final se confirma tras inspección del espacio.</p>
+          <a href="#" id="result-whatsapp" class="btn btn-primary" target="_blank" rel="noopener" style="width:100%; justify-content:center;">Confirmar este estimado por WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="estimator-nav">
+        <button class="btn btn-ghost" id="btn-back" style="visibility:hidden;">Atrás</button>
+        <button class="btn btn-ghost" id="btn-restart" style="display:none;">Empezar de nuevo</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="zona">
+  <div class="container">
+    <div class="area-box">
+      <div>
+        <h3>Zona de servicio</h3>
+        <p>Avalon Park y áreas comerciales de Orlando y Central Florida.</p>
+      </div>
+      <div class="zip-pill">ZIP 32828 · Avalon Park</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Rhema 360 Cleaning Services</h4>
+        <p>Limpieza comercial y residencial<br>Orlando · Avalon Park · Central Florida</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/1XXXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:PENDIENTE@rhema360cleaning.com">PENDIENTE@rhema360cleaning.com</a>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <a href="#comercial">Limpieza comercial</a>
+        <a href="#residencial">Limpieza residencial</a>
+        <a href="#cotizar">Cotizar</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Rhema 360 Cleaning Services. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<a href="https://wa.me/1XXXXXXXXXX" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.92C22 6.45 17.5 2 12.04 2zm5.87 14.02c-.25.7-1.45 1.35-2 1.44-.51.08-1.16.11-1.87-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.93-4.28-5.08-4.48-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.05-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.18.01.44-.07.68.52.25.6.85 2.08.92 2.23.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.35 1.44.3.15.47.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.75-.17 1.45z"/></svg>
+</a>
+
+<script>
+(function(){
+  const state = { tipo: null, superficie: null, tamano: null };
+  const steps = document.querySelectorAll('.step');
+  let current = 1;
+
+  function showStep(n) {
+    steps.forEach(s => s.classList.toggle('active', +s.dataset.step === n));
+    document.getElementById('btn-back').style.visibility = n === 1 ? 'hidden' : 'visible';
+    document.getElementById('btn-restart').style.display = n === 4 ? 'inline-flex' : 'none';
+    current = n;
+  }
+
+  function selectOpt(container, key) {
+    container.addEventListener('click', (e) => {
+      const opt = e.target.closest('.opt');
+      if (!opt) return;
+      [...container.children].forEach(c => c.classList.remove('selected'));
+      opt.classList.add('selected');
+      state[key] = opt.dataset.value;
+      setTimeout(() => {
+        if (current < 3) showStep(current + 1);
+        else calculate();
+      }, 250);
+    });
+  }
+
+  selectOpt(document.getElementById('opt-tipo'), 'tipo');
+  selectOpt(document.getElementById('opt-superficie'), 'superficie');
+  selectOpt(document.getElementById('opt-tamano'), 'tamano');
+
+  document.getElementById('btn-back').addEventListener('click', () => {
+    if (current > 1) showStep(current - 1);
+  });
+  document.getElementById('btn-restart').addEventListener('click', () => {
+    state.tipo = state.superficie = state.tamano = null;
+    document.querySelectorAll('.opt.selected').forEach(o => o.classList.remove('selected'));
+    showStep(1);
+  });
+
+  // Rangos base por superficie (USD), multiplicados por tamaño y ajustados por tipo.
+  // TODO: reemplazar con precios reales de Rhema 360 Cleaning Services.
+  const BASE = {
+    alfombra: [120, 260],
+    ventanas: [90, 200],
+    tile:     [150, 320],
+    vct:      [180, 380],
+  };
+  const SIZE_MULT = { pequeno: 1, mediano: 1.8, grande: 3, xgrande: 4.5 };
+
+  function calculate() {
+    const [lo, hi] = BASE[state.superficie];
+    const mult = SIZE_MULT[state.tamano];
+    let rangeLo = Math.round((lo * mult) / 10) * 10;
+    let rangeHi = Math.round((hi * mult) / 10) * 10;
+    if (state.tipo === 'comercial') { rangeLo = Math.round(rangeLo * 1.15 / 10) * 10; rangeHi = Math.round(rangeHi * 1.15 / 10) * 10; }
+    document.getElementById('result-range').textContent = `$${rangeLo} – $${rangeHi}`;
+
+    const tipoLabel = state.tipo === 'comercial' ? 'comercial' : 'residencial';
+    const msg = encodeURIComponent(`Hola, hice el estimado en la página: limpieza ${tipoLabel} de ${state.superficie}, tamaño ${state.tamano}. Me dio un rango de $${rangeLo}-$${rangeHi}. Quiero confirmar el precio.`);
+    document.getElementById('result-whatsapp').href = `https://wa.me/1XXXXXXXXXX?text=${msg}`;
+    showStep(4);
+  }
+})();
+</script>
+
+</body>
+</html>
